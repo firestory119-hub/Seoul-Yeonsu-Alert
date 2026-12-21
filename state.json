@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T09:20:41",
+  "updated_at": "2026-12-21T19:13:45",
   "available_keys": [],
-  "last_login_ok": true,
-  "last_error": null
+  "last_login_ok": false,
+  "last_error": "HTTPSConnectionPool(host='yeonsu.eseoul.go.kr', port=443): Read timed out. (read timeout=30)"
 }
