@@ -1,6 +1,9 @@
 {
-  "updated_at": "2026-12-29T08:09:27",
-  "available_keys": [],
+  "updated_at": "2026-12-29T16:31:42",
+  "available_keys": [
+    "00003005|2027-01-02|2027-01-03|24평|1",
+    "00003012|2027-01-08|2027-01-09|A형|1"
+  ],
   "last_login_ok": true,
   "last_error": null
 }
